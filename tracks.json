@@ -1,1 +1,146 @@
-
+{
+  "version": 2,
+  "tracks": [
+    {
+      "id": "m-1",
+      "category": "marathi",
+      "categories": ["qasaid", "marathi"],
+      "title": "مرثية في وفاة أحمد الزنجبيلة",
+      "poet": "أبو أسامة سليمان الكندي",
+      "vocalist": "مقدمة: أبو محمد رزق عبادي شايع — لطلب الزوامل: 772973701",
+      "audioUrl": "https://raw.githubusercontent.com/alkndymhmdmbkhwtmhfwz-beep/zawamil-media/main/marathi-1.mp3"
+    },
+    {
+      "id": "z-5",
+      "category": "zawamil",
+      "title": "تهنئة الكوادر في زفاف الشيخ طاهر",
+      "poet": "أبو أسامة سليمان الكندي",
+      "vocalist": "مقدمة من: أبي سلمان هارون الكندي وأبي أسامة الكندي ومحمد بن مبخوت الكندي — لطلب الزوامل: 772973701",
+      "audioUrl": "https://raw.githubusercontent.com/alkndymhmdmbkhwtmhfwz-beep/zawamil-media/main/zamil-5.mp3"
+    },
+    {
+      "id": "z-10",
+      "category": "zawamil",
+      "title": "القول الباهر في تهنئة آل قفيل للشيخ طاهر",
+      "poet": "أبو أسامة سليمان الكندي",
+      "vocalist": "مقدمة من: صالح عوض مساعد وعوض صالح مساعد وعلي محمد أحمد ومحمود مساعد صالح — لطلب الزوامل: 772973701",
+      "audioUrl": "https://raw.githubusercontent.com/alkndymhmdmbkhwtmhfwz-beep/zawamil-media/main/zamil-10.mp3"
+    },
+    {
+      "id": "z-12",
+      "category": "zawamil",
+      "title": "المسك الفاخر في زفاف عمر بن ماهر",
+      "poet": "أبو أسامة سليمان الكندي",
+      "vocalist": "المهنئون: جده عمر بن مرعي ووالده ماهر بن عمر وعمه الشيخ عبدالله بن عمر — لطلب الزوامل: 772973701",
+      "audioUrl": "https://raw.githubusercontent.com/alkndymhmdmbkhwtmhfwz-beep/zawamil-media/main/zamil-12.mp3"
+    },
+    {
+      "id": "z-13",
+      "category": "zawamil",
+      "title": "شموخ وصاب وفخر شارح",
+      "poet": "البدء: أبو تميم الشارحي — الجواب: أبو أسامة سليمان الكندي الوصابي",
+      "vocalist": "لطلب الزوامل: 772973701",
+      "audioUrl": "https://raw.githubusercontent.com/alkndymhmdmbkhwtmhfwz-beep/zawamil-media/main/zamil-13.mp3"
+    },
+    {
+      "id": "z-14",
+      "category": "zawamil",
+      "categories": ["zawamil", "qasaid"],
+      "title": "تهنئة الأماجد في زفاف أكرم بن خالد",
+      "poet": "أبو أسامة سليمان الكندي",
+      "vocalist": "إهداء: الشيخ هارون بن محمد الكندي ومحمد بن مبخوت الكندي — لطلب الزوامل: 772973701",
+      "audioUrl": "https://raw.githubusercontent.com/alkndymhmdmbkhwtmhfwz-beep/zawamil-media/main/zamil-14.mp3"
+    },
+    {
+      "id": "z-15",
+      "category": "zawamil",
+      "title": "الزامل الباهر في زفاف أحمد بن شاكر",
+      "poet": "أبو أسامة سليمان الكندي",
+      "vocalist": "إهداء: هارون الكندي ومختار الكندي ونبيل المسلمي ومحمد الكندي وأسامة الكندي — لطلب الزوامل: 772973701",
+      "audioUrl": "https://raw.githubusercontent.com/alkndymhmdmbkhwtmhfwz-beep/zawamil-media/main/zamil-15.mp3"
+    },
+    {
+      "id": "z-16",
+      "category": "zawamil",
+      "title": "العود الهندي في أفراح آل الكندي",
+      "poet": "أبو أسامة سليمان الكندي",
+      "vocalist": "إهداء: يونس بن محمد الكندي وإخوانه — لطلب الزوامل: 772973701",
+      "audioUrl": "https://raw.githubusercontent.com/alkndymhmdmbkhwtmhfwz-beep/zawamil-media/main/zamil-16.mp3"
+    },
+    {
+      "id": "z-17",
+      "category": "zawamil",
+      "title": "الزامل المحكم في زفاف الحبيشي أكرم",
+      "poet": "أبو أسامة سليمان الكندي",
+      "vocalist": "إهداء: عبدالملك الإبي والحسن الإبي وهشام العطاب وأحمد العزعزي وآخرون — لطلب الزوامل: 772973701",
+      "audioUrl": "https://raw.githubusercontent.com/alkndymhmdmbkhwtmhfwz-beep/zawamil-media/main/zamil-17.mp3"
+    },
+    {
+      "id": "z-18",
+      "category": "zawamil",
+      "title": "الزامل الماجد في زفاف العريس خالد",
+      "poet": "أبو أسامة سليمان الكندي",
+      "vocalist": "إهداء: الأستاذ رضوان الكندي — لطلب الزوامل: 772973701",
+      "audioUrl": "https://raw.githubusercontent.com/alkndymhmdmbkhwtmhfwz-beep/zawamil-media/main/zamil-18.mp3"
+    },
+    {
+      "id": "z-19",
+      "category": "zawamil",
+      "title": "عقد الجمان في زفاف عبدالرحمن",
+      "poet": "أبو أسامة سليمان الكندي",
+      "vocalist": "إهداء: هارون الكندي ومحمد الكندي وسليمان الكندي — لطلب الزوامل: 772973701",
+      "audioUrl": "https://raw.githubusercontent.com/alkndymhmdmbkhwtmhfwz-beep/zawamil-media/main/zamil-19.mp3"
+    },
+    {
+      "id": "q-2",
+      "category": "qasaid",
+      "categories": ["zawamil", "qasaid"],
+      "title": "المسك والريحان في ختم بشرى وسلمان",
+      "poet": "أبو أسامة سليمان الكندي",
+      "vocalist": "إهداء: والدهما أبو سلمان هارون بن محمد الكندي — لطلب الزوامل: 772973701",
+      "audioUrl": "https://raw.githubusercontent.com/alkndymhmdmbkhwtmhfwz-beep/zawamil-media/main/qasida-2.mp3"
+    },
+    {
+      "id": "m-2",
+      "category": "marathi",
+      "categories": ["qasaid", "marathi"],
+      "title": "مرثية في وفاة حلمي وولده عبدالله",
+      "poet": "أبو أسامة سليمان الكندي",
+      "vocalist": "مقدمة: محمد حيدر الفقيه وعلاء سعيد رامي",
+      "audioUrl": "https://raw.githubusercontent.com/alkndymhmdmbkhwtmhfwz-beep/zawamil-media/main/marathi-2.mp3"
+    },
+    {
+      "id": "z-20",
+      "category": "zawamil",
+      "title": "الزامل المحبوب في زفاف عبدالله المنصوب",
+      "poet": "أبو أسامة سليمان الكندي",
+      "vocalist": "إهداء: بشير بن عبدالواحد المنصوب وإخوانه",
+      "audioUrl": "https://raw.githubusercontent.com/alkndymhmdmbkhwtmhfwz-beep/zawamil-media/main/zamil-20.mp3"
+    },
+    {
+      "id": "z-21",
+      "category": "zawamil",
+      "title": "الزامل الحالي في زفاف العريس الغالي",
+      "poet": "أبو أسامة سليمان الكندي",
+      "vocalist": "إهداء: لكل عريس — لطلب الزوامل: 772973701",
+      "audioUrl": "https://raw.githubusercontent.com/alkndymhmdmbkhwtmhfwz-beep/zawamil-media/main/zamil-21.mp3"
+    },
+    {
+      "id": "z-22",
+      "category": "zawamil",
+      "title": "المعدد يعيش العمر في قلبين",
+      "poet": "أبو أسامة سليمان الكندي",
+      "vocalist": "لطلب الزوامل: 772973701",
+      "audioUrl": "https://raw.githubusercontent.com/alkndymhmdmbkhwtmhfwz-beep/zawamil-media/main/zamil-22.mp3"
+    },
+    {
+      "id": "m-3",
+      "category": "marathi",
+      "categories": ["qasaid", "marathi"],
+      "title": "مرثية في وفاة أمه وابنته وابنة أخيه",
+      "poet": "أبو أسامة سليمان الكندي",
+      "vocalist": "مقدمة: أبو أسامة خالد الشرفي — لطلب الزوامل: 772973701",
+      "audioUrl": "https://raw.githubusercontent.com/alkndymhmdmbkhwtmhfwz-beep/zawamil-media/main/marathi-3.mp3"
+    }
+  ]
+}
