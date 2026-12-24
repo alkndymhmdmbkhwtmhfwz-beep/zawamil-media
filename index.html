@@ -540,7 +540,8 @@
     };
 
     const syncView = () => {
-      updateCategoryCounts();
+     updateCategoryCounts();
+      document.querySelector('.player').style.display=currentTab==='qasaid'?'none':'';
       const isHome = currentTab === null;
       homeView.style.display = isHome ? 'block' : 'none';
       sectionBar.classList.toggle('open', !isHome);
