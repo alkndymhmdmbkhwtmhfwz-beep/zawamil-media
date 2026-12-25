@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اطلب زاملك</title>
+<style>
+body{background:#0a2e26;color:#fff;font-family:Arial;margin:0;padding:18px;text-align:center}
+h1{color:#f5d78e}.bal{background:#123f36;border:2px solid #f5d78e;border-radius:16px;padding:16px;font-size:22px}
+.card{background:#123f36;border:1px solid #f5d78e;border-radius:16px;padding:16px;margin:14px 0}
+.price{color:#f5d78e;font-size:26px;font-weight:bold}
+button{background:#f5d78e;color:#0a2e26;border:0;border-radius:24px;padding:12px 26px;font-size:17px;font-weight:bold;width:100%}
+input{width:90%;padding:12px;border-radius:12px;border:0;font-size:16px;text-align:center;margin:8px 0}
+</style></head><body>
+<h1>🎙️ اطلب زاملك</h1>
+<div class="bal">💰 رصيدك: <b id="bal">0</b> ريال سعودي</div>
+<div id="pkgs"></div>
+<div class="card"><h3>شحن الرصيد</h3>
+<p>حوّل المبلغ، وبعدها بيرسلك كود الشحن واتساب</p>
+<button onclick="charge()">📲 اطلب شحن واتساب</button>
+<input id="code" placeholder="ادخل كود الشحن هنا">
+<button onclick="redeem()">تفعيل الكود</button></div>
+<script>
+const WA='967776644023';
+const pkgs=[['زامل مكتوب فقط',100],['مكتوب + تلحين صوت',400],['كامل: كلمات + تلحين + تصميم فيديو',800]];
+const codes={1332154465:100,1636810986:100,2683736255:100,4281131025:100,2664258268:100,2965457330:400,1716950875:400,1017318366:400,3364547240:400,3490126072:400,1900204576:800,1850433722:800,4210634454:800,2872694221:800,2624597417:800};
+let bal=+localStorage.getItem('bal')||0;
+let used=JSON.parse(localStorage.getItem('used')||'[]');
+function show(){document.getElementById('bal').textContent=bal;localStorage.setItem('bal',bal)}
+document.getElementById('pkgs').innerHTML=pkgs.map((p,i)=>
+`<div class="card"><h3>${p[0]}</h3><div class="price">${p[1]} سعودي</div><br>
+<button onclick="order(${i})">اطلب الآن</button></div>`).join('');
+function wa(t){location.href='https://wa.me/'+WA+'?text='+encodeURIComponent(t)}
+function charge(){wa('السلام عليكم، أبغى أشحن رصيد في التطبيق')}
+function order(i){const[n,p]=pkgs[i];
+ if(bal<p){alert('رصيدك ما يكفي، اشحن أول');charge();return}
+ bal-=p;show();
+ wa('طلب جديد: '+n+' بسعر '+p+' سعودي، وانخصم من رصيدي. باقي رصيدي '+bal)}
+function hash(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)>>>0}return h}
+function redeem(){const c=document.getElementById('code').value.trim().toUpperCase();
+ const h=hash(c);
+ if(!codes[h]){alert('الكود غلط');return}
+ if(used.includes(h)){alert('الكود مستخدم من قبل');return}
+ used.push(h);localStorage.setItem('used',JSON.stringify(used));
+ bal+=codes[h];show();alert('تم الشحن ✅ رصيدك الآن '+bal)}
+show();
+</script></body></html>
